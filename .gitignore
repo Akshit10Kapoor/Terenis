@@ -1,0 +1,41 @@
+# Dataset
+dataset/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Model checkpoints
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+*.ckpt
+
+# Training outputs
+runs/
+outputs/
+analysis/
+logs/
+checkpoints/
+
+# Cache
+.cache/
+*.cache
