@@ -1,0 +1,8 @@
+path: /Users/akshitkapoor/Documents/terenis_training/dataset/BharatPotHole/BharatPotHole
+
+train: train/images
+val: valid/images
+test: test/images
+
+names:
+  0: pothole
