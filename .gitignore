@@ -1,6 +1,9 @@
 # Dataset
 dataset/
 
+#sam2
+sam2/
+
 # Python
 __pycache__/
 *.py[cod]
